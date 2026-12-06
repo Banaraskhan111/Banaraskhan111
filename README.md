@@ -54,8 +54,10 @@ I am developing practical cybersecurity skills through hands-on labs, technical 
 | Project | Domain |
 |---|---|
 | [Splunk SOC Monitoring Dashboard](https://github.com/Banaraskhan111/Splunk-SOC-Monitoring-Dashboard) | SIEM & Security Monitoring |
+| [Pakistan Cybersecurity Industry Index](https://github.com/Banaraskhan111/Pakistan-Cybersecurity-Industry-Index) | Cybersecurity Industry Research |
 | [Wireshark Network Traffic Analysis](https://github.com/Banaraskhan111/Wireshark-Network-Traffic-Analysis) | Network Security |
 | [Nmap Vulnerability Assessment](https://github.com/Banaraskhan111/Nmap-Vulnerability-Assessment) | Vulnerability Analysis |
+
 
 ---
 
@@ -77,17 +79,17 @@ I am developing practical cybersecurity skills through hands-on labs, technical 
 
 ---
 
-## GitHub Statistics
+
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Banaraskhan111&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Banaraskhan111&layout=compact&theme=github_dark&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=Banaraskhan111&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Banaraskhan111&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
 </div>
+
+[View My GitHub Contributions](https://github.com/Banaraskhan111)
+
 
 ---
 
