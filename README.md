@@ -2,7 +2,7 @@
 
 # BANARAS KHAN
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Cybersecurity+Undergraduate;Aspiring+SOC+Analyst;Blue+Team+%7C+DFIR;Threat+Hunting+%7C+AI+Security" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Computerscience+Undergraduate;Aspiring+SOC+Analyst;Blue+Team+%7C+DFIR;Threat+Hunting+%7C+AI+Security" />
 
 ### Detect. Investigate. Defend.
 
